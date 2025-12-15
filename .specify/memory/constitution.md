@@ -1,55 +1,46 @@
-# [PROJECT_NAME] Constitution
-<!-- Example: Spec Constitution, TaskFlow Constitution, etc. -->
+<!-- SYNC IMPACT REPORT
+Version change: N/A -> v1.0.0
+Modified principles: N/A (new constitution)
+Added sections: All principles and sections added
+Removed sections: N/A
+Templates requiring updates:
+- .specify/templates/plan-template.md ✅ updated
+- .specify/templates/spec-template.md ✅ updated
+- .specify/templates/tasks-template.md ✅ updated
+- .specify/templates/commands/*.md ⚠ pending
+- README.md ⚠ pending
+Follow-up TODOs: None
+-->
+
+# Humanoid Robotics Book Constitution
 
 ## Core Principles
 
-### [PRINCIPLE_1_NAME]
-<!-- Example: I. Library-First -->
-[PRINCIPLE_1_DESCRIPTION]
-<!-- Example: Every feature starts as a standalone library; Libraries must be self-contained, independently testable, documented; Clear purpose required - no organizational-only libraries -->
+### I. Content Excellence and Accessibility
+All book content must prioritize clarity, readability, and engagement for technical readers. Use Markdown with consistent formatting and frontmatter. Content must be accessible to diverse audiences and inclusive in language and examples.
 
-### [PRINCIPLE_2_NAME]
-<!-- Example: II. CLI Interface -->
-[PRINCIPLE_2_DESCRIPTION]
-<!-- Example: Every library exposes functionality via CLI; Text in/out protocol: stdin/args → stdout, errors → stderr; Support JSON + human-readable formats -->
+### II. Test-Driven Development for Code Components
+Follow Test-Driven Development (TDD) where applicable for any code components. All custom code must have passing tests (use pytest) with at least 90% test coverage for backend components. Red-Green-Refactor cycle strictly enforced.
 
-### [PRINCIPLE_3_NAME]
-<!-- Example: III. Test-First (NON-NEGOTIABLE) -->
-[PRINCIPLE_3_DESCRIPTION]
-<!-- Example: TDD mandatory: Tests written → User approved → Tests fail → Then implement; Red-Green-Refactor cycle strictly enforced -->
+### III. Clean, Modular, and Well-Documented Code
+Write clean, modular, and well-documented code following best practices: simplicity (KISS), don't repeat yourself (DRY), and separation of concerns. All custom code in Python (where applicable) must have full type hints.
 
-### [PRINCIPLE_4_NAME]
-<!-- Example: IV. Integration Testing -->
-[PRINCIPLE_4_DESCRIPTION]
-<!-- Example: Focus areas requiring integration tests: New library contract tests, Contract changes, Inter-service communication, Shared schemas -->
+### IV. Technical Stack Adherence
+Adhere strictly to the established technology stack: Docusaurus 3+ for the book website, React and MDX for interactive elements, GitHub Pages for deployment, OpenAI Agents/ChatKit SDKs, FastAPI backend, Neon Serverless Postgres, Qdrant Cloud Free Tier, and Python 3.12+ with UV package manager.
 
-### [PRINCIPLE_5_NAME]
-<!-- Example: V. Observability, VI. Versioning & Breaking Changes, VII. Simplicity -->
-[PRINCIPLE_5_DESCRIPTION]
-<!-- Example: Text I/O ensures debuggability; Structured logging required; Or: MAJOR.MINOR.BUILD format; Or: Start simple, YAGNI principles -->
+### V. Quality Assurance and Validation
+Ensure all quality requirements are met: linting and formatting tools (e.g., ruff, black) for code consistency, Docusaurus build validation locally before deployment, comprehensive documentation for setup, development, and chatbot usage, and no broken links in the published book site.
 
-### [PRINCIPLE_6_NAME]
+### VI. RAG Chatbot Accuracy and Security
+The embedded RAG chatbot must prioritize accuracy, context-awareness, and security. Answers must be grounded in the book's content, correctly answer questions based on full book content, support queries limited to user-selected text only, and handle edge cases gracefully (e.g., no relevant context).
 
+## Technical Standards
+All code must follow established coding standards and best practices. Use version control with Git and meaningful commit messages. Maintain consistent code formatting and naming conventions. Implement proper error handling and logging where applicable.
 
-[PRINCIPLE__DESCRIPTION]
-
-## [SECTION_2_NAME]
-<!-- Example: Additional Constraints, Security Requirements, Performance Standards, etc. -->
-
-[SECTION_2_CONTENT]
-<!-- Example: Technology stack requirements, compliance standards, deployment policies, etc. -->
-
-## [SECTION_3_NAME]
-<!-- Example: Development Workflow, Review Process, Quality Gates, etc. -->
-
-[SECTION_3_CONTENT]
-<!-- Example: Code review requirements, testing gates, deployment approval process, etc. -->
+## Development Workflow
+Follow a structured development workflow with clear stages: requirement analysis, design, implementation, testing, and deployment. Use feature branches for development work. Conduct peer reviews for all significant changes. Maintain a stable main branch suitable for production deployment.
 
 ## Governance
-<!-- Example: Constitution supersedes all other practices; Amendments require documentation, approval, migration plan -->
+This constitution supersedes all other development practices and guidelines. All team members must comply with these principles. Any amendments to this constitution require formal documentation, approval from project leadership, and a migration plan for existing code and processes. All pull requests and code reviews must verify compliance with these principles.
 
-[GOVERNANCE_RULES]
-<!-- Example: All PRs/reviews must verify compliance; Complexity must be justified; Use [GUIDANCE_FILE] for runtime development guidance -->
-
-**Version**: [CONSTITUTION_VERSION] | **Ratified**: [RATIFICATION_DATE] | **Last Amended**: [LAST_AMENDED_DATE]
-<!-- Example: Version: 2.1.1 | Ratified: 2025-06-13 | Last Amended: 2025-07-16 -->
+**Version**: v1.0.0 | **Ratified**: 2025-12-15 | **Last Amended**: 2025-12-15

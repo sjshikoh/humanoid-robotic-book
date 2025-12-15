@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(git add .)",
+      "Bash(git commit -m \"docs: create comprehensive project constitution for humanoid robotics book\n\n- Replace constitution template with actual content for the humanoid robotics book project\n- Define 6 core principles covering content excellence, TDD, clean code, tech stack adherence, quality assurance, and RAG chatbot accuracy\n- Add technical standards, development workflow, and governance sections\n- Set up constitution for Docusaurus-based book with embedded RAG chatbot\n- Include requirements for GitHub Pages deployment and technical stack (FastAPI, Neon Postgres, Qdrant Cloud)\n\nThis establishes the foundational guidelines for the entire project.\")"
+    ]
+  }
+}
